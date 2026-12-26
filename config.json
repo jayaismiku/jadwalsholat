@@ -1,0 +1,86 @@
+{
+  "namaMasjid": "Masjid At-Taqwa",
+  "alamat": "Komplek De Green Residen, Rancaekek",
+  "kota": "Rancaekek, Kab. Bandung",
+  "lintang": -6.963306,
+  "bujur": 107.768515,
+  "zonaWaktu": 7,
+  "ketinggianMeter": 800,
+  "ihtiyatMenit": 2,
+  "sudutSubuh": 20,
+  "sudutIsya": 18,
+  "koreksiMenit": {
+    "imsak": 0,
+    "subuh": 1,
+    "syuruk": 0,
+    "dzuhur": 1,
+    "ashar": 1,
+    "maghrib": 2,
+    "isya": 1
+  },
+  "koreksiHijriah": 0,
+  "hijriahGantiSaatMaghrib": true,
+  "adzanMenit": 4,
+  "iqamahMenit": {
+    "subuh": 12,
+    "dzuhur": 10,
+    "ashar": 10,
+    "maghrib": 7,
+    "isya": 10
+  },
+  "lamaSholatMenit": 12,
+  "jumatMenit": 45,
+  "suara": true,
+  "detikPerSlide": 15,
+  "latar": "hijau",
+  "latarPekat": 55,
+  "teksBerjalan": [
+    "Maghrib Mengaji ba'da Maghrib",
+    "Mohon nonaktifkan nada dering HP selama berada di dalam masjid"
+  ],
+  "petugasJumat": {
+    "khatib": "",
+    "imam": "",
+    "muadzin": ""
+  },
+  "kas": {
+    "saldo": "",
+    "pemasukan": "",
+    "pengeluaran": "",
+    "perTanggal": ""
+  },
+  "pengumuman": [
+    {
+      "judul": "Maghrib Mengaji",
+      "isi": "Ba'da Maghrib di masjid."
+    }
+  ],
+  "gambar": [],
+  "ayat": [
+    {
+      "arab": "إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَوْقُوتًا",
+      "arti": "Sholat adalah kewajiban bagi orang-orang beriman yang waktunya telah ditentukan.",
+      "sumber": "Makna QS An-Nisa: 103"
+    },
+    {
+      "arab": "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+      "arti": "Dengan mengingat Allah, hati menjadi tenteram.",
+      "sumber": "Makna QS Ar-Ra'd: 28"
+    },
+    {
+      "arab": "إِنَّ مَعَ الْعُسْرِ يُسْرًا",
+      "arti": "Bersama kesulitan ada kemudahan.",
+      "sumber": "Makna QS Al-Insyirah: 6"
+    },
+    {
+      "arab": "إِنَّ الصَّلَاةَ تَنْهَىٰ عَنِ الْفَحْشَاءِ وَالْمُنْكَرِ",
+      "arti": "Sholat mencegah dari perbuatan keji dan mungkar.",
+      "sumber": "Makna QS Al-Ankabut: 45"
+    },
+    {
+      "arab": "",
+      "arti": "Sholat berjamaah lebih utama dua puluh tujuh derajat daripada sholat sendirian.",
+      "sumber": "Makna hadis riwayat Bukhari dan Muslim"
+    }
+  ]
+}
