@@ -31,14 +31,14 @@
   "lamaSholatMenit": 12,
   "jumatMenit": 45,
   "suara": true,
-  "detikPerSlide": 15,
+  "detikPerSlide": 20,
   "latar": "hijau",
   "latarPekat": 55,
   "teksBerjalan": [
     "Harap menonaktifkan nada dering HP selama sholat sedang berlangsung",
     "Hadirilah! Kajian rutin khusus ikhwan setiap malam Jumat ba'da Isya di masjid At-Taqwa",
     "Hadirilah! Kajian rutin khusus akhwat setiap Kamis sore ba'da Ashar di masjid At-Taqwa",
-    "Ikutilah! Maghrib Mengaji ba'da Maghrib khusus untuk anak-anak di masjid At-Taqwa",
+    "Ikutilah! Maghrib Mengaji ba'da Maghrib khusus untuk anak-anak di masjid At-Taqwa"
   ],
   "petugasJumat": {
     "khatib": "Ustadz A",
