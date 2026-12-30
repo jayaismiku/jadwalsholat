@@ -69,6 +69,10 @@ header{display:flex;justify-content:space-between;align-items:flex-start;padding
 #penuh .kecil2{font-size:2.2rem;color:var(--redup)}
 #penuh.sholat{background:#000;color:#8fa79c}
 #penuh.sholat h1{font-size:4.6rem;font-weight:500}
+#penuh.bergambar{justify-content:flex-start;padding-top:5.5rem}
+#penuh.bergambar h1{position:relative;font-size:4.9rem;line-height:1.22;font-weight:650;color:#f3f6ee;max-width:78rem;white-space:pre-line;text-shadow:0 .15rem 1.2rem rgba(0,20,12,.95)}
+#penuh .fotoSholat,#penuh .redup{position:absolute;top:0;left:0;width:100%;height:100%}
+#penuh .fotoSholat{object-fit:cover}#penuh .redup{background:#000}
 #penuh.iqamah{background:var(--tembok)}
 #penuh.iqamah .besar{color:var(--lampu)}
 #info{position:fixed;left:50%;transform:translateX(-50%);bottom:6rem;background:var(--lampu);color:#1c2b20;border:0;padding:1rem 2rem;font-size:2rem;font-weight:650;cursor:pointer}

@@ -31,6 +31,9 @@ var BAWAAN = {
   },
   "lamaSholatMenit": 12,
   "jumatMenit": 45,
+  "pesanSholat": "Luruskan shaf kalian, karena lurusnya shaf termasuk bagian dari menegakkan salat",
+  "latarSholat": "src/background/sholat-berjamaah.jpg",
+  "redupSholat": 35,
   "suara": true,
   "detikPerSlide": 15,
   "latar": "hijau",
@@ -183,7 +186,7 @@ function keadaan(t) {
     if (jumat) { if (m < C.jumatMenit * 60) return { mode: 'jumat', s: s }; continue; }
     iq = Math.max(C.iqamahMenit[s], C.adzanMenit) * 60;
     if (m < iq) return { mode: 'iqamah', s: s, sisa: iq - m };
-    if (m < iq + C.lamaSholatMenit * 60) return { mode: 'sholat', s: s, awal: m - iq < 60 };
+    if (m < iq + C.lamaSholatMenit * 60) return { mode: 'sholat', s: s };
   }
   for (i = 0; i < 5; i++) if (h[SHOLAT[i]] * 60 > dtk) return { mode: 'biasa', s: SHOLAT[i], sisa: h[SHOLAT[i]] * 60 - dtk, t: t };
   var b = new Date(t.getTime() + 864e5);
@@ -232,11 +235,11 @@ function susunLatar() {
 var DOA = 'اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ وَالصَّلَاةِ الْقَائِمَةِ آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ';
 var tandaPenuh = '', tandaDeret = '', detikLalu = -1;
 function layarPenuh(k, t) {
-  var p = $('penuh'), tanda = k.mode + k.s + (k.awal ? 1 : 0);
+  var p = $('penuh'), tanda = k.mode + k.s;
   if (k.mode === 'biasa') { p.hidden = true; tandaPenuh = ''; return; }
   if (tanda !== tandaPenuh) {
     tandaPenuh = tanda; p.hidden = false; p.innerHTML = '';
-    p.className = k.mode === 'jumat' ? 'sholat' : k.mode === 'adzan' ? k.s : k.mode;
+    p.className = k.mode === 'jumat' ? 'sholat' : k.mode === 'adzan' ? k.s : k.mode === 'sholat' ? 'sholat bergambar' : k.mode;
     var n = namaSholat(k.s, t);
     if (k.mode === 'adzan') {
       p.appendChild(el('h1', '', 'Waktu ' + n + ' telah masuk'));
@@ -253,10 +256,10 @@ function layarPenuh(k, t) {
       var j = C.petugasJumat, b = [];
       if (j.khatib) b.push('Khatib: ' + j.khatib); if (j.imam) b.push('Imam: ' + j.imam);
       if (b.length) p.appendChild(el('p', '', b.join(', ')));
-    } else if (k.awal) {
-      p.appendChild(el('h1', '', 'Luruskan dan rapatkan shaf'));
-      p.appendChild(el('p', '', 'Mohon nonaktifkan nada dering HP.'));
-    } /* setelah satu menit layar gelap total supaya tidak mengganggu sholat */
+    } else { /* selama sholat: gambar diam yang diredupkan dan satu pesan, tanpa jam atau gerakan */
+      if (C.latarSholat) { var g = el('img', 'fotoSholat'); g.alt = ''; g.onerror = function () { g.remove(); }; g.src = C.latarSholat; p.appendChild(g); var r = el('div', 'redup'); r.style.opacity = Math.max(0, Math.min(90, Number(C.redupSholat) || 0)) / 100; p.appendChild(r); }
+      p.appendChild(el('h1', '', C.pesanSholat));
+    }
   }
   var sisa = p.querySelector('.sisa'); if (sisa) sisa.textContent = dua(Math.floor(k.sisa / 60)) + ':' + dua(k.sisa % 60);
 }
@@ -396,8 +399,12 @@ function gambarAtur() {
 
   g = bagian(f, 'Adzan, iqamah, dan sholat', 'Jarak iqamah dihitung dari masuknya waktu, dalam menit.'); f.appendChild(g);
   SHOLAT.forEach(function (n) { isian(g, 'Iqamah ' + NAMA[n], 'iqamahMenit.' + n, 'angka'); });
-  isian(g, 'Lama adzan', 'adzanMenit', 'angka'); isian(g, 'Lama layar gelap', 'lamaSholatMenit', 'angka'); isian(g, 'Lama sholat Jumat', 'jumatMenit', 'angka');
+  isian(g, 'Lama adzan', 'adzanMenit', 'angka'); isian(g, 'Lama layar sholat', 'lamaSholatMenit', 'angka'); isian(g, 'Lama sholat Jumat', 'jumatMenit', 'angka');
   isian(f, 'Bunyi penanda adzan dan iqamah', 'suara', 'cek');
+
+  bagian(f, 'Layar saat sholat');
+  isian(f, 'Pesan', 'pesanSholat', 'teks'); isian(f, 'Gambar latar', 'latarSholat', '', 'Jalur berkas gambar di server. Kosongkan untuk layar hitam.');
+  isian(f, 'Tingkat redup (0 sampai 90)', 'redupSholat', 'angka', 'Makin besar, makin gelap.');
 
   bagian(f, 'Latar layar');
   var ll = el('label', '', 'Jenis latar'), ls = el('select'), bawaan = F.latar === 'hijau' || !F.latar;

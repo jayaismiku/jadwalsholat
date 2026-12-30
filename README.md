@@ -41,6 +41,10 @@ Flyer tegak tampil setinggi layar di sebelah kiri; gambar mendatar tampil di pan
 
 Untuk mencoba di laptop, buka lewat Live Server di VS Code. Bila `index.html` dibuka dengan klik dua kali, `config.json` tidak terbaca.
 
+## Layar saat sholat
+
+Selama sholat (setelah iqamah, sepanjang `lamaSholatMenit`) layar menampilkan `pesanSholat` di atas gambar `latarSholat`. `redupSholat` mengatur gelapnya, 0 sampai 90. Kosongkan `latarSholat` untuk layar hitam.
+
 ## Mengganti latar
 
 Buka Pengaturan, bagian **Latar layar**: hijau bermotif, atau video/gambar sendiri.
