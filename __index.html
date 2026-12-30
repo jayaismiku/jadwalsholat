@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#06402b">
+  <title>Jadwal sholat</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="ikon.png">
+  <link rel="stylesheet" href="src/css/style.css">
+  <link rel="preload" href="src/css/font.css" as="style">
+</head>
+<body>
+  <div id="latar"></div>
+  <div id="layar">
+    <header>
+      <button id="nama" title="Buka pengaturan"></button>
+      <div id="tanggal"><div id="masehi"></div><div id="hijriah"></div></div>
+    </header>
+    <main id="tengah">
+      <section id="waktu"><div id="jam">00:00<i>00</i></div><div id="menuju"></div></section>
+      <section id="papan"><div id="isi"></div></section>
+    </main>
+    <section id="deret" aria-label="Jadwal sholat"></section>
+    <div id="berjalan"></div>
+  </div>
+  <div id="penuh" hidden></div>
+  <button id="info" hidden></button>
+  <div id="atur" hidden></div>
+
+  <script src="src/js/script.js"></script>
+</body>
+</html>
