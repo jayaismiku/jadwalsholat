@@ -28,15 +28,15 @@
     "maghrib": 7,
     "isya": 10
   },
-  "lamaSholatMenit": 12,
+  "lamaSholatMenit": 10,
   "jumatMenit": 45,
   "suara": true,
   "detikPerSlide": 20,
-  "latar": "hijau",
-  "latarPekat": 55,
+  "latar": "src/background/mountain-landscape.png",
+  "latarPekat": 70,
   "teksBerjalan": [
     "Harap menonaktifkan nada dering HP selama sholat sedang berlangsung",
-    "Hadirilah! Kajian rutin khusus ikhwan setiap malam Jumat ba'da Isya di masjid At-Taqwa",
+    "Hadirilah! Kajian rutin khusus ikhwan setiap Jumat malam ba'da Isya di masjid At-Taqwa",
     "Hadirilah! Kajian rutin khusus akhwat setiap Kamis sore ba'da Ashar di masjid At-Taqwa",
     "Ikutilah! Maghrib Mengaji ba'da Maghrib khusus untuk anak-anak di masjid At-Taqwa"
   ],
@@ -58,11 +58,11 @@
     },
     {
       "judul": "Kajian Rutin Khusus Akhwat",
-      "isi": "Hadirilah! Kajian rutin khusus akhwat setiap Kamis sore ba'da Ashar di masjid At-Taqwa."
+      "isi": "Hadirilah! Kajian rutin khusus Akhwat setiap Kamis sore ba'da Ashar di masjid At-Taqwa."
     },
     {
       "judul": "Kajian Rutin Khusus Ikhwan",
-      "isi": "Hadirilah! Kajian rutin khusus ikhwan setiap malam Jumat ba'da Isya di masjid At-Taqwa."
+      "isi": "Hadirilah! Kajian rutin khusus ikhwan setiap Jumat malam ba'da Isya di masjid At-Taqwa.",
     }
   ],
   "gambar": ["src/flyer/Pekan-1-Hadist-Arbain.jpeg", "src/flyer/Pekan-2-Tahsin.jpeg", "src/flyer/Pekan-3-Tahfidz.jpeg", "src/flyer/Pekan-4-Tafsir.jpeg"],
