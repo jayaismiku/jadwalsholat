@@ -1,6 +1,90 @@
-
 /* cadangan bila config.json tidak terbaca */
-var BAWAAN = {"namaMasjid": "Masjid At-Taqwa", "alamat": "Komplek De Green Residen, Rancaekek", "kota": "Rancaekek, Kab. Bandung", "lintang": -6.963306, "bujur": 107.768515, "zonaWaktu": 7, "ketinggianMeter": 800, "ihtiyatMenit": 2, "sudutSubuh": 20, "sudutIsya": 18, "koreksiMenit": {"imsak": 0, "subuh": 1, "syuruk": 0, "dzuhur": 1, "ashar": 1, "maghrib": 2, "isya": 1}, "koreksiHijriah": 0, "hijriahGantiSaatMaghrib": true, "adzanMenit": 4, "iqamahMenit": {"subuh": 12, "dzuhur": 10, "ashar": 10, "maghrib": 7, "isya": 10}, "lamaSholatMenit": 12, "jumatMenit": 45, "suara": true, "detikPerSlide": 15, "latar": "hijau", "latarPekat": 55, "teksBerjalan": ["Maghrib Mengaji ba'da Maghrib", "Mohon nonaktifkan nada dering HP selama berada di dalam masjid"], "petugasJumat": {"khatib": "", "imam": "", "muadzin": ""}, "kas": {"saldo": "", "pemasukan": "", "pengeluaran": "", "perTanggal": ""}, "pengumuman": [{"judul": "Maghrib Mengaji", "isi": "Ba'da Maghrib di masjid."}], "gambar": [], "ayat": [{"arab": "إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَوْقُوتًا", "arti": "Sholat adalah kewajiban bagi orang-orang beriman yang waktunya telah ditentukan.", "sumber": "Makna QS An-Nisa: 103"}, {"arab": "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ", "arti": "Dengan mengingat Allah, hati menjadi tenteram.", "sumber": "Makna QS Ar-Ra'd: 28"}, {"arab": "إِنَّ مَعَ الْعُسْرِ يُسْرًا", "arti": "Bersama kesulitan ada kemudahan.", "sumber": "Makna QS Al-Insyirah: 6"}, {"arab": "إِنَّ الصَّلَاةَ تَنْهَىٰ عَنِ الْفَحْشَاءِ وَالْمُنْكَرِ", "arti": "Sholat mencegah dari perbuatan keji dan mungkar.", "sumber": "Makna QS Al-Ankabut: 45"}, {"arab": "", "arti": "Sholat berjamaah lebih utama dua puluh tujuh derajat daripada sholat sendirian.", "sumber": "Makna hadis riwayat Bukhari dan Muslim"}]};
+var BAWAAN = {
+  "namaMasjid": "Masjid At-Taqwa",
+  "alamat": "Komplek De Green Residen, Rancaekek",
+  "kota": "Rancaekek, Kab. Bandung",
+  "lintang": -6.963306,
+  "bujur": 107.768515,
+  "zonaWaktu": 7,
+  "ketinggianMeter": 800,
+  "ihtiyatMenit": 2,
+  "sudutSubuh": 20,
+  "sudutIsya": 18,
+  "koreksiMenit": {
+    "imsak": 0,
+    "subuh": 1,
+    "syuruk": 0,
+    "dzuhur": 1,
+    "ashar": 1,
+    "maghrib": 2,
+    "isya": 1
+  },
+  "koreksiHijriah": 0,
+  "hijriahGantiSaatMaghrib": true,
+  "adzanMenit": 4,
+  "iqamahMenit": {
+    "subuh": 12,
+    "dzuhur": 10,
+    "ashar": 10,
+    "maghrib": 7,
+    "isya": 10
+  },
+  "lamaSholatMenit": 12,
+  "jumatMenit": 45,
+  "suara": true,
+  "detikPerSlide": 15,
+  "latar": "hijau",
+  "latarPekat": 55,
+  "teksBerjalan": [
+    "Maghrib Mengaji ba'da Maghrib",
+    "Mohon nonaktifkan nada dering HP selama berada di dalam masjid"
+  ],
+  "petugasJumat": {
+    "khatib": "",
+    "imam": "",
+    "muadzin": ""
+  },
+  "kas": {
+    "saldo": "",
+    "pemasukan": "",
+    "pengeluaran": "",
+    "perTanggal": ""
+  },
+  "pengumuman": [
+    {
+      "judul": "Maghrib Mengaji",
+      "isi": "Ba'da Maghrib di masjid."
+    }
+  ],
+  "gambar": [],
+  "ayat": [
+    {
+      "arab": "إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَوْقُوتًا",
+      "arti": "Sholat adalah kewajiban bagi orang-orang beriman yang waktunya telah ditentukan.",
+      "sumber": "Makna QS An-Nisa: 103"
+    },
+    {
+      "arab": "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+      "arti": "Dengan mengingat Allah, hati menjadi tenteram.",
+      "sumber": "Makna QS Ar-Ra'd: 28"
+    },
+    {
+      "arab": "إِنَّ مَعَ الْعُسْرِ يُسْرًا",
+      "arti": "Bersama kesulitan ada kemudahan.",
+      "sumber": "Makna QS Al-Insyirah: 6"
+    },
+    {
+      "arab": "إِنَّ الصَّلَاةَ تَنْهَىٰ عَنِ الْفَحْشَاءِ وَالْمُنْكَرِ",
+      "arti": "Sholat mencegah dari perbuatan keji dan mungkar.",
+      "sumber": "Makna QS Al-Ankabut: 45"
+    },
+    {
+      "arab": "",
+      "arti": "Sholat berjamaah lebih utama dua puluh tujuh derajat daripada sholat sendirian.",
+      "sumber": "Makna hadis riwayat Bukhari dan Muslim"
+    }
+  ]
+};
 /* Perhitungan waktu sholat: Subuh 20 derajat, Isya 18 derajat, Ashar bayangan 1x (kriteria yang dipakai Kemenag) */
 var D = Math.PI / 180;
 function matahari(jd) {
@@ -39,7 +123,6 @@ function hitungJadwal(y, m, d, c) {
   h.isya = j('isya', cari(19, 1, tetap(-c.sudutIsya)), i);
   return h;
 }
-
 var SHOLAT = ['subuh', 'dzuhur', 'ashar', 'maghrib', 'isya'];
 var SEMUA = ['imsak', 'subuh', 'syuruk', 'dzuhur', 'ashar', 'maghrib', 'isya'];
 var NAMA = { imsak: 'Imsak', subuh: 'Subuh', syuruk: 'Syuruk', dzuhur: 'Dzuhur', ashar: 'Ashar', maghrib: 'Maghrib', isya: 'Isya' };
@@ -63,7 +146,7 @@ function lokal() { try { return JSON.parse(localStorage.getItem(KUNCI)); } catch
 var dariServer = salin(BAWAAN), C, geserUji = 0, memo = {};
 function terapkan() {
   C = gabung(BAWAAN, dariServer); var l = lokal(); if (l) C = gabung(C, l);
-  memo = {}; nomorSlide = -1; tandaDeret = ''; tandaPenuh = '';
+  memo = {}; gagal = {}; nomorSlide = -1; tandaDeret = ''; tandaPenuh = '';
   $('nama').innerHTML = ''; $('nama').appendChild(el('b', '', C.namaMasjid)); $('nama').appendChild(el('span', '', C.alamat));
   document.title = 'Jadwal sholat ' + C.namaMasjid;
   susunLatar(); susunTeks(); gantiSlide(); detak();
@@ -223,13 +306,14 @@ function susunDeret(k, menit) {
 }
 
 /* papan isi bergantian */
-var nomorSlide = -1, pewaktuSlide;
+var nomorSlide = -1, pewaktuSlide, gagal = {};
 function daftarSlide() {
   var a = [], j = C.petugasJumat, s = C.kas, hari = kini().getUTCDay(), info = [];
-  (C.pengumuman || []).forEach(function (p) { if (p.judul || p.isi) info.push({ j: 'umum', d: p }); });
+  /* pengumuman dan flyer berselang-seling supaya flyer tidak menunggu di urutan terakhir */
+  var um = (C.pengumuman || []).filter(function (p) { return p.judul || p.isi; }), fl = (C.gambar || []).filter(function (g) { return g && !gagal[g]; });
+  for (var q = 0; q < Math.max(um.length, fl.length); q++) { if (fl[q]) info.push({ j: 'gambar', d: fl[q] }); if (um[q]) info.push({ j: 'umum', d: um[q] }); }
   if ((hari === 4 || hari === 5) && (j.khatib || j.imam || j.muadzin)) info.push({ j: 'tabel', judul: 'Petugas sholat Jumat', b: [['Khatib', j.khatib], ['Imam', j.imam], ['Muadzin', j.muadzin]] });
   if (s.saldo) info.push({ j: 'tabel', judul: 'Kas masjid' + (s.perTanggal ? ' per ' + s.perTanggal : ''), b: [['Pemasukan', s.pemasukan], ['Pengeluaran', s.pengeluaran], ['Saldo', s.saldo]] });
-  (C.gambar || []).forEach(function (g) { if (g) info.push({ j: 'gambar', d: g }); });
   var ay = C.ayat || [], n = Math.max(ay.length, info.length);
   for (var i = 0; i < n; i++) { if (ay.length) a.push({ j: 'ayat', d: ay[i % ay.length] }); if (info.length) a.push(info[i % info.length]); }
   return a;
@@ -240,14 +324,14 @@ function gantiSlide() {
   nomorSlide = (nomorSlide + 1) % a.length; var s = a[nomorSlide];
   isi.style.opacity = 0;
   setTimeout(function () {
-    isi.innerHTML = ''; isi.style.fontSize = '';
+    isi.innerHTML = ''; $('papan').className = s.j === 'gambar' ? 'flyer' : ''; $('layar').classList.remove('sorot');
     if (s.j === 'ayat') { if (s.d.arab) isi.appendChild(el('div', 'arab', s.d.arab)); isi.appendChild(el('p', 'arti', s.d.arti)); isi.appendChild(el('small', '', s.d.sumber)); }
     else if (s.j === 'umum') { isi.appendChild(el('h2', '', s.d.judul)); s.d.isi.split('\n').forEach(function (x) { isi.appendChild(el('p', '', x)); }); }
-    else if (s.j === 'gambar') { var g = el('img'); g.alt = ''; g.onerror = gantiSlide; g.src = s.d; isi.appendChild(g); }
+    else if (s.j === 'gambar') { var g = el('img'); g.alt = ''; g.onload = function () { /* flyer tegak ditampilkan setinggi layar */ if (g.parentNode && g.naturalHeight > g.naturalWidth) $('layar').classList.add('sorot'); }; g.onerror = function () { gagal[s.d] = 1; if (window.console) console.warn('Gambar tidak ditemukan: ' + s.d + '. Periksa nama berkas di config.json, termasuk huruf besar dan kecil.'); nomorSlide--; gantiSlide(); }; g.src = s.d; isi.appendChild(g); }
     else { isi.appendChild(el('h2', '', s.judul)); var tb = el('table'); s.b.forEach(function (r) { if (!r[1]) return; var tr = el('tr'); tr.appendChild(el('td', '', r[0])); tr.appendChild(el('td', '', r[1])); tb.appendChild(tr); }); isi.appendChild(tb); }
     /* kecilkan isi yang terlalu panjang agar muat */
     isi.style.transform = ''; var muat = $('papan').clientHeight * .9, tinggi = isi.scrollHeight;
-    if (tinggi > muat) isi.style.transform = 'scale(' + (muat / tinggi) + ')';
+    if (s.j !== 'gambar' && tinggi > muat) isi.style.transform = 'scale(' + (muat / tinggi) + ')';
     isi.style.opacity = 1;
   }, 500);
 }
@@ -360,7 +444,7 @@ function coba(s, menit) {
 
 /* ambil config.json terbaru tiap 5 menit; bila internet mati, data terakhir tetap dipakai */
 function ambil() {
-  if (!window.fetch || location.protocol.indexOf('http') !== 0) return;
+  if (!window.fetch || location.protocol.indexOf('http') !== 0) { if (window.console) console.warn('Halaman dibuka langsung dari berkas, jadi config.json tidak dibaca. Pakai Live Server atau GitHub Pages.'); return; }
   fetch('config.json?t=' + Date.now()).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) {
     if (!j || !j.namaMasjid) return;
     if (JSON.stringify(j) !== JSON.stringify(dariServer)) { dariServer = j; terapkan(); }

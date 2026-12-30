@@ -26,7 +26,9 @@ header{display:flex;justify-content:space-between;align-items:flex-start;padding
 #isi table{width:100%;border-collapse:collapse;font-size:2.4rem}
 #isi td{padding:.65rem 0;border-top:.12rem solid #3a8a66;vertical-align:top}
 #isi td:last-child{text-align:right;font-weight:650}
-#isi img{display:block;max-width:100%;max-height:25rem;margin:auto}
+#papan.flyer{padding:.6rem}
+#papan.flyer #isi{height:100%}
+#isi img{display:block;width:100%;height:100%;object-fit:contain}
 /* deretan lengkung: tiap waktu adalah jendela dengan langit pada jam itu */
 #deret{display:flex;align-items:flex-end;padding:0 2.6rem;height:17.6rem}
 .lengkung{flex:1.15;height:14.4rem;margin-right:1rem;position:relative}
@@ -89,6 +91,13 @@ header{display:flex;justify-content:space-between;align-items:flex-start;padding
 #pesan{font-weight:650;color:#0f5145}
 :focus-visible{outline:3px solid var(--lampu);outline-offset:3px}
 #atur :focus-visible{outline-color:#c27a00}
+/* flyer tegak: flyer di kiri setinggi layar, jam dan jadwal bergeser ke kanan */
+html:not(.tegak) .sorot #papan{position:absolute;left:0;top:0;bottom:4.6rem;width:37.6rem;margin:0}
+html:not(.tegak) .sorot header,html:not(.tegak) .sorot #tengah,html:not(.tegak) .sorot #deret{margin-left:37.6rem}
+.sorot #nama b{font-size:2.8rem}.sorot #nama span{font-size:1.5rem}.sorot #tanggal{font-size:1.8rem}
+html:not(.tegak) .sorot #waktu{width:100%;align-items:center}
+html:not(.tegak) .sorot .kecil{display:none}
+html:not(.tegak) .sorot .langit b{font-size:3.9rem}html:not(.tegak) .sorot .nanti b{font-size:4.8rem}
 /* HP / layar tegak */
 .tegak header{padding:2rem 2rem 0}.tegak #nama b{font-size:2.6rem}.tegak #tanggal{font-size:1.75rem}
 .tegak #tengah{flex-direction:column;padding:1.5rem 2rem}

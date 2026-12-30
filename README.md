@@ -31,6 +31,16 @@ Isi ayat dan hadis diubah langsung di `config.json`, bagian `ayat`.
 
 Repositori ini bisa dilihat umum. Jangan menaruh data pribadi jamaah di dalamnya.
 
+## Susunan berkas
+
+- `index.html`, `config.json`, `sw.js`, `manifest.json`, `ikon.png` harus tetap di folder utama.
+- `src/css`, `src/js`: tampilan dan program.
+- `src/flyer`, `src/background`: gambar. Tulis jalurnya dari folder utama, misalnya `src/flyer/Pekan-1.jpeg`. Huruf besar, huruf kecil, dan akhiran berkas harus sama persis.
+
+Flyer tegak tampil setinggi layar di sebelah kiri; gambar mendatar tampil di panel. Kecilkan flyer ke tinggi sekitar 1080 piksel, di bawah 500 KB, supaya ringan di TV.
+
+Untuk mencoba di laptop, buka lewat Live Server di VS Code. Bila `index.html` dibuka dengan klik dua kali, `config.json` tidak terbaca.
+
 ## Mengganti latar
 
 Buka Pengaturan, bagian **Latar layar**: hijau bermotif, atau video/gambar sendiri.

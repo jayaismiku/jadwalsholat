@@ -1,6 +1,6 @@
 /* Menyimpan salinan supaya layar tetap jalan saat internet mati */
-var N = 'jadwal-masjid-1';
-self.addEventListener('install', function (e) { e.waitUntil(caches.open(N).then(function (c) { return c.addAll(['./', 'config.json']); }).then(function () { return self.skipWaiting(); })); });
+var N = 'jadwal-masjid-2';
+self.addEventListener('install', function (e) { e.waitUntil(caches.open(N).then(function (c) { return c.addAll(['./', 'config.json', 'src/css/font.css', 'src/css/style.css', 'src/js/script.js']); }).then(function () { return self.skipWaiting(); })); });
 self.addEventListener('activate', function (e) { e.waitUntil(self.clients.claim()); });
 self.addEventListener('fetch', function (e) {
   var u = new URL(e.request.url); if (e.request.method !== 'GET' || u.origin !== location.origin) return;
