@@ -35,29 +35,37 @@
   "latar": "hijau",
   "latarPekat": 55,
   "teksBerjalan": [
-    "Maghrib Mengaji ba'da Maghrib",
-    "Mohon nonaktifkan nada dering HP selama sholat sedang berlangsung",
-    "Hadirilah! Kajian rutin khusus ikhwan setiap malam Jumat ba'da Isya di masjid",
-    "Hadirilah! Kajian rutin khusus akhwat setiap Kamis sore ba'da Ashar di masjid"
+    "Harap menonaktifkan nada dering HP selama sholat sedang berlangsung",
+    "Hadirilah! Kajian rutin khusus ikhwan setiap malam Jumat ba'da Isya di masjid At-Taqwa",
+    "Hadirilah! Kajian rutin khusus akhwat setiap Kamis sore ba'da Ashar di masjid At-Taqwa",
+    "Ikutilah! Maghrib Mengaji ba'da Maghrib khusus untuk anak-anak di masjid At-Taqwa",
   ],
   "petugasJumat": {
-    "khatib": "",
-    "imam": "",
-    "muadzin": ""
+    "khatib": "Ustadz A",
+    "imam": "Ustadz B",
+    "muadzin": "Ustadz C"
   },
   "kas": {
-    "saldo": "",
-    "pemasukan": "",
-    "pengeluaran": "",
-    "perTanggal": ""
+    "saldo": "Rp. 1.200.000",
+    "pemasukan": "Rp. 500.000",
+    "pengeluaran": "Rp. 300.000",
+    "perTanggal": "25 November 2026"
   },
   "pengumuman": [
     {
-      "judul": "Maghrib Mengaji",
-      "isi": "Ba'da Maghrib di masjid."
+      "judul": "Program Maghrib Mengaji",
+      "isi": "Ikutilah! Maghrib Mengaji ba'da Maghrib khusus untuk anak-anak."
+    },
+    {
+      "judul": "Kajian Rutin Khusus Akhwat",
+      "isi": "Hadirilah! Kajian rutin khusus akhwat setiap Kamis sore ba'da Ashar di masjid At-Taqwa."
+    },
+    {
+      "judul": "Kajian Rutin Khusus Ikhwan",
+      "isi": "Hadirilah! Kajian rutin khusus ikhwan setiap malam Jumat ba'da Isya di masjid At-Taqwa."
     }
   ],
-  "gambar": [],
+  "gambar": ["src/flyer/Pekan-1-Hadist-Arbain.jpeg", "src/flyer/Pekan-2-Tahsin.jpeg", "src/flyer/Pekan-3-Tahfidz.jpeg", "src/flyer/Pekan-4-Tafsir.jpeg"],
   "ayat": [
     {
       "arab": "إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَوْقُوتًا",
